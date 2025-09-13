@@ -1,0 +1,200 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.miyya{
+width: 1440px;
+height: 89px;
+padding: 30px 122px;
+display: flex;
+gap: 20px;
+align-items: center;
+
+}
+.miyya:hover{
+    opacity: 0.8;
+}
+.button{
+    width: 156px;
+height: 41px;
+border-radius: 6px;
+padding-top: 12px;
+padding-right: 24px;
+padding-bottom: 12px;
+padding-left: 24px;
+background: #101010;
+color: white;
+margin-left: 700px;
+}
+.button:hover{
+    background-color: white;
+    border: solid 2px green;
+    color: green;
+
+}
+.soz:hover{
+    color: green;
+
+}
+
+.miyya:active{
+       opacity: 0.5;
+}
+
+
+.button:active{
+    background: #101010;
+    color: white;
+
+}
+.YOZUVIMG{
+    width: 1440px;
+    height: 340px;
+    display: flex;
+    justify-content: space-around;
+
+}
+.box123{
+    width: 550px;
+    height: 333px;
+    margin-left: 20px;
+    gap: 10px;
+}
+.button2{
+    width: 168px;
+    height: 59px;
+
+gap: 10px;
+border-radius: 6px;
+padding-top: 20px;
+padding-right: 40px;
+padding-bottom: 20px;
+padding-left: 40px;
+background: #1AAB7B;
+font-size: 16px;
+color: white;
+
+}
+
+.button2:hover{
+    border: solid 2px green;
+    background-color: white;
+    color:rgb(0, 0, 0);
+}
+.button2:active{
+    background: #4ac099;
+    
+}
+
+
+.seriybox{
+    background: #F2F4F6;
+    width: 1440px;
+    height: 938px;
+    margin-top: 200px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.boxs{
+    width: 1190px;
+    height: 748px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 23px;
+}
+.box{
+    width: 380px;
+    height: 358px;
+    background-color: white;
+    background-origin: padding-box;       
+    border: 2px solid #E1E7ED;
+    padding: 40px 30px;
+    gap: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.box:hover{
+    background: #1AAB7B;
+    color: white;
+    
+}
+b:hover{
+    text-decoration: underline;
+}
+
+
+
+.mars{
+    width: 1216px;
+    height: 772px;
+    margin-top: 132px;
+    padding: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.marsimg{
+    background: url(image\ 1\ \(1\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1216px;
+    height: 515px;
+
+    margin-top: 157px;
+}
+.name{
+    width: 565px;
+    height: 434px;
+    
+    background: #000000BA;
+    margin: 45px auto ;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 32px 72px;
+
+}
+
+
+
+input{
+    width: 463.23809814453125px;
+    height: 46px;
+    background: #00000031;
+    border-bottom: 2px solid whitesmoke;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.enddiv{
+    width: 1440px;
+    height: 220px;
+    background-color: black;
+    margin: 900px 0px;
+    padding: 96px 113px;
+    display: flex;
+    gap: 1000px;
+
+}
